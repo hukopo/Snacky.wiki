@@ -1,7 +1,7 @@
 Привет, эта страница создана для разработчиков проекта  
 Здесь будут лежать полезные ссылки по курсу "Промышленная разработка на Java"  
 
-[Слайды лекций](https://naumen-student.github.io/EnterpriseJavaCourse-a2019/)  
+[Слайды лекций](https://naumen-student.github.io/EnterpriseJavaCourse-a2019/) & _[Слайды лекций прошлого года](https://naumen-student.github.io/EnterpriseJavaCourse-s2019/)_  
 [Описание практики](https://naumen-student.github.io/EnterpriseJavaCourse-a2019/doc/practice.html)  
 
 ### Требования к проектам  
